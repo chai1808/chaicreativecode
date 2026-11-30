@@ -81,22 +81,15 @@
       "skills": ["HTML, CSS, JavaScript, ASP.NET(C#), サクラエディタ"]
     },
     {
-      "date": "2014年10月-2015年2月",
-      "mainTitle": "部品在庫管理システム保守・改修",
-      "subDescription":
-        "Oracleを使ったSQLチューニング、Javaを使ったシステム改修、その他、デバッグ・仕様書作成",
-      "skills": ["HTML, CSS, Java, JavaScript, Oracle, Linux, JSP, Excel, Eclipse, Salesforce"]
-    },
-    {
-      "date": "2015年4月-2015年7月",
-      "mainTitle": "物流顧客管理システム保守・改修",
+      "date": "2014年10月-2015年7月",
+      "mainTitle": "ITソリューション事業におけるシステム保守・改修",
       "subDescription":
         "Oracleを使ったSQLチューニング、Javaを使ったシステム改修、その他、デバッグ・仕様書作成",
       "skills": ["HTML, CSS, Java, JavaScript, Oracle, Linux, JSP, Excel, Eclipse, Salesforce"]
     },
     {
       "date": "2016年5月-2016年6月",
-      "mainTitle": "製造工場内システム保守・改修",
+      "mainTitle": "製造工場内ソリューション事業部システム保守・改修",
       "subDescription": "C言語を使ったバックエンドシステム改修、ログ解析、パフォーマンスチューニング",
       "skills": ["C, Perl, Visual Studio(Debugger/Performance Profiler), TortoiseSVN"]
     },

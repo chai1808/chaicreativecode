@@ -81,22 +81,15 @@
       "skills": ["HTML, CSS, JavaScript, ASP.NET(C#), Sakura Editor"]
     },
     {
-      "date": "Oct 2014 - Feb 2015",
-      "mainTitle": "Parts Inventory Management System Support and Maintenance",
-      "subDescription":
-        "SQL tuning using Oracle, system modification using Java, debugging, and specification document creation.",
-      "skills": ["HTML, CSS, Java, JavaScript, Oracle, Linux, JSP, Excel, Eclipse, Salesforce"]
-    },
-    {
-      "date": "Apr 2015 - Jul 2015",
-      "mainTitle": "Logistics Customer Management System Support and Maintenance",
+      "date": "Oct 2014 - Jul 2015",
+      "mainTitle": "System Maintenance and Enhancement for IT Solutions",
       "subDescription":
         "SQL tuning using Oracle, system modification using Java, debugging, and specification document creation.",
       "skills": ["HTML, CSS, Java, JavaScript, Oracle, Linux, JSP, Excel, Eclipse, Salesforce"]
     },
     {
       "date": "May 2016 - Jun 2016",
-      "mainTitle": "Manufacturing Systems Support and Maintenance",
+      "mainTitle": "System Maintenance and Enhancement for Manufacturing Plant Solutions",
       "subDescription": "Backend system modification and Performance Improvement using C language, and log analysis.",
       "skills": ["C, Perl, Visual Studio(Debugger/Performance Profiler), TortoiseSVN"]
     },
