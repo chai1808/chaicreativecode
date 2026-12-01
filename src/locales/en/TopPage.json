@@ -88,10 +88,10 @@
       "skills": ["HTML, CSS, Java, JavaScript, Oracle, Linux, JSP, Excel, Eclipse, Salesforce"]
     },
     {
-      "date": "May 2016 - Jun 2016",
+      "date": "Mar 2016 - Jun 2016",
       "mainTitle": "System Maintenance and Enhancement for Manufacturing Plant Solutions",
       "subDescription": "Backend system modification and Performance Improvement using C language, and log analysis.",
-      "skills": ["C, Perl, Visual Studio(Debugger/Performance Profiler), TortoiseSVN"]
+      "skills": ["C, Ruby on Rails, Visual Studio(Debugger/Performance Profiler), TortoiseSVN"]
     },
     {
       "date": "Aug 2016 - Jul 2018",

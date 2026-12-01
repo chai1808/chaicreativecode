@@ -88,10 +88,10 @@
       "skills": ["HTML, CSS, Java, JavaScript, Oracle, Linux, JSP, Excel, Eclipse, Salesforce"]
     },
     {
-      "date": "2016年5月-2016年6月",
+      "date": "2016年3月-2016年6月",
       "mainTitle": "製造工場内ソリューション事業部システム保守・改修",
       "subDescription": "C言語を使ったバックエンドシステム改修、ログ解析、パフォーマンスチューニング",
-      "skills": ["C, Perl, Visual Studio(Debugger/Performance Profiler), TortoiseSVN"]
+      "skills": ["C, Ruby on Rails, Visual Studio(Debugger/Performance Profiler), TortoiseSVN"]
     },
     {
       "date": "2016年8月-2018年7月",
