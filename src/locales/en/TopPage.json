@@ -76,13 +76,13 @@
     },
     {
       "date": "Jul 2014 - Sep 2014",
-      "mainTitle": "Service Booking System Development for Nursing Care & Welfare",
+      "mainTitle": "IoT System Development for the Nursing Care Industry",
       "subDescription": "System development, unit testing, integration testing, and specification document creation.",
       "skills": ["HTML, CSS, JavaScript, ASP.NET(C#), Sakura Editor"]
     },
     {
       "date": "Sep 2014 - Jul 2015",
-      "mainTitle": "System Maintenance and Enhancement for IT Solutions",
+      "mainTitle": "Database Operations and Maintenance for SaaS-Integrated Systems and Application Modification",
       "subDescription":
         "SQL tuning using Oracle, system modification using Java, debugging, and specification document creation.",
       "skills": ["HTML, CSS, Java, JavaScript, Oracle, Linux, JSP, Excel, Eclipse, Salesforce"]
